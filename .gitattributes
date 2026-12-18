@@ -1,0 +1,15 @@
+*.cc linguist-vendored
+*.cpp linguist-vendored
+*.h linguist-vendored
+CMakeLists.txt linguist-vendored
+*.cmake linguist-vendored
+*.html linguist-vendored
+*.js linguist-vendored
+*.json linguist-vendored
+*.swift linguist-vendored
+*.kt linguist-vendored
+*.kts linguist-vendored
+*.gradle linguist-vendored
+*.plist linguist-vendored
+*.storyboard linguist-vendored
+*.xib linguist-vendored
